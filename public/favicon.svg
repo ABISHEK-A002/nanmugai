@@ -1,0 +1,29 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .circle-bg {
+        fill: hsl(323 58% 82%);
+      }
+      .circle-border {
+        stroke: hsl(259 49% 52%);
+        stroke-width: 2;
+        fill: none;
+      }
+    </style>
+    <clipPath id="circleClip">
+      <circle cx="32" cy="32" r="30"/>
+    </clipPath>
+  </defs>
+  
+  <!-- Outer circle background -->
+  <circle cx="32" cy="32" r="30" class="circle-bg"/>
+  
+  <!-- Inner circle border -->
+  <circle cx="32" cy="32" r="30" class="circle-border"/>
+  
+  <!-- Clipped content area -->
+  <g clip-path="url(#circleClip)">
+    <circle cx="32" cy="32" r="28" fill="hsl(280 40% 97%)"/>
+    <text x="32" y="36" font-family="'Playfair Display', serif" font-size="28" font-weight="600" text-anchor="middle" fill="hsl(259 49% 52%)">N</text>
+  </g>
+</svg>
