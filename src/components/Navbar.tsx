@@ -54,8 +54,8 @@ const Navbar = () => {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden bg-background/95 backdrop-blur-md border-b border-border animate-fade-in-up">
-          <div className="flex flex-col items-center gap-4 py-6">
+        <div className="md:hidden bg-background/95 backdrop-blur-md border-b border-border animate-fade-in-up max-h-[calc(100vh_-_70px)] overflow-y-auto">
+          <div className="flex flex-col items-center gap-4 py-6 px-4">
             {navLinks.map((link) => (
               <a
                 key={link.href}
@@ -69,7 +69,7 @@ const Navbar = () => {
             <a
               href="#contact"
               onClick={() => setOpen(false)}
-              className="gradient-cta text-secondary-foreground px-6 py-2.5 rounded-full text-sm font-medium"
+              className="gradient-cta text-secondary-foreground px-6 py-2.5 rounded-full text-sm font-medium w-full text-center"
             >
               Book a Session
             </a>
