@@ -192,6 +192,43 @@
   }
 }
 
+/* Hero image enchantment animations */
+@keyframes orbit {
+  0% { transform: rotate(0deg) translateX(var(--orbit-radius, 160px)) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(var(--orbit-radius, 160px)) rotate(-360deg); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+  30%, 70% { opacity: 1; transform: scale(1) rotate(180deg); }
+}
+
+@keyframes gentle-breathe {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 12px hsl(323 58% 82% / 0.3)); }
+  50% { transform: scale(1.03); filter: drop-shadow(0 0 24px hsl(259 49% 52% / 0.35)); }
+}
+
+@keyframes ring-spin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes ring-spin-reverse {
+  from { transform: translate(-50%, -50%) rotate(360deg); }
+  to { transform: translate(-50%, -50%) rotate(0deg); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  25% { transform: translateY(-8px) translateX(4px); }
+  75% { transform: translateY(4px) translateX(-6px); }
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -241,8 +278,41 @@ html {
   animation: rotate-slow 20s linear infinite;
 }
 
+.animate-gentle-breathe {
+  animation: gentle-breathe 4s ease-in-out infinite;
+}
+
+.animate-orbit {
+  animation: orbit var(--orbit-duration, 12s) linear infinite;
+}
+
+.animate-sparkle {
+  animation: sparkle var(--sparkle-duration, 3s) ease-in-out infinite;
+}
+
+.animate-ring-spin {
+  animation: ring-spin 18s linear infinite;
+}
+
+.animate-ring-spin-reverse {
+  animation: ring-spin-reverse 24s linear infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle var(--twinkle-duration, 2s) ease-in-out infinite;
+}
+
+.animate-drift {
+  animation: drift 8s ease-in-out infinite;
+}
+
 .animation-delay-200 { animation-delay: 0.2s; }
 .animation-delay-400 { animation-delay: 0.4s; }
 .animation-delay-600 { animation-delay: 0.6s; }
+.animation-delay-800 { animation-delay: 0.8s; }
+.animation-delay-1000 { animation-delay: 1s; }
+.animation-delay-1500 { animation-delay: 1.5s; }
 .animation-delay-2000 { animation-delay: 2s; }
+.animation-delay-2500 { animation-delay: 2.5s; }
+.animation-delay-3000 { animation-delay: 3s; }
 .animation-delay-4000 { animation-delay: 4s; }
