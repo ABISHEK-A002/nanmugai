@@ -1,63 +1,84 @@
 import logo from "@/assets/nanmugai-logo.png";
 
+const socialLinks = [
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/nanmugai_nivetha",
+    icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+      </svg>
+    ),
+  },
+  {
+    label: "YouTube",
+    href: "https://www.youtube.com/@nanmugai",
+    icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+        <path d="m10 15 5-3-5-3z" />
+      </svg>
+    ),
+  },
+  {
+    label: "WhatsApp",
+    href: "https://wa.me/919342093851",
+    icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+        <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+      </svg>
+    ),
+  },
+  {
+    label: "Email",
+    href: "mailto:nanmugai.nivetha@gmail.com",
+    icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <rect width="20" height="16" x="2" y="4" rx="2" />
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+      </svg>
+    ),
+  },
+];
+
 const Footer = () => {
   return (
-    <footer id="contact" className="bg-foreground py-12 sm:py-16 lg:py-20 animate-slide-in-up">
-      <div className="container mx-auto px-4">
-        {/* Main Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 lg:gap-12 mb-8 sm:mb-10 lg:mb-12">
+    <footer className="border-t border-border/40">
+      <div className="container mx-auto px-4 py-8">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Brand */}
-          <div className="flex flex-col items-start">
-            <div className="flex items-center gap-3 mb-4">
-              <img src={logo} alt="Nanmugai" className="h-10 w-10 sm:h-12 sm:w-12 rounded-full object-cover flex-shrink-0" />
-              <span className="font-heading text-lg sm:text-xl font-semibold text-background">Nanmugai</span>
-            </div>
-            <p className="text-background/60 text-xs sm:text-sm leading-relaxed max-w-xs">
-              Empowering parents with knowledge, confidence, and calm guidance through pregnancy, birth, and beyond.
-            </p>
+          <a href="#home" className="flex items-center gap-2.5 group">
+            <img
+              src={logo}
+              alt="Nanmugai"
+              className="h-9 w-9 rounded-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <span className="font-heading text-lg font-semibold text-foreground">
+              Nanmugai
+            </span>
+          </a>
+
+          {/* Social icons */}
+          <div className="flex items-center gap-3">
+            {socialLinks.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={link.label}
+                className="w-9 h-9 rounded-full border border-border/50 flex items-center justify-center text-muted-foreground hover:text-secondary hover:border-secondary/40 hover:bg-secondary/5 transition-all duration-300"
+              >
+                {link.icon}
+              </a>
+            ))}
           </div>
 
-          {/* Links */}
-          <div className="flex flex-col items-start">
-            <h4 className="font-heading text-base sm:text-lg font-semibold text-background mb-3 sm:mb-4">Quick Links</h4>
-            <nav className="flex flex-col gap-2 w-full">
-              {["Home", "About", "Services", "Testimonials"].map((link) => (
-                <a
-                  key={link}
-                  href={`#${link.toLowerCase()}`}
-                  className="text-background/60 text-xs sm:text-sm hover:text-primary transition-colors duration-300"
-                >
-                  {link}
-                </a>
-              ))}
-            </nav>
-          </div>
-
-          {/* Contact */}
-          <div className="flex flex-col items-start sm:col-span-2 lg:col-span-1">
-            <h4 className="font-heading text-base sm:text-lg font-semibold text-background mb-3 sm:mb-4">Get in Touch</h4>
-            <div className="space-y-2 text-background/60 text-xs sm:text-sm mb-4">
-              <p>📧 hello@nanmugai.com</p>
-              <p>📱 +91 9342093851</p>
-              <p>📍 Chennai, India</p>
-            </div>
-            <div className="flex gap-3 sm:gap-4 flex-wrap">
-              {["Instagram", "Facebook", "YouTube"].map((social) => (
-                <a
-                  key={social}
-                  href="#"
-                  className="text-background/40 text-xs hover:text-primary transition-colors duration-300"
-                >
-                  {social}
-                </a>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        {/* Divider */}
-        <div className="border-t border-background/10 pt-6 sm:pt-8 text-center">
-          <p className="text-background/40 text-xs sm:text-sm">
+          {/* Copyright */}
+          <p className="text-muted-foreground text-xs">
             © {new Date().getFullYear()} Nanmugai. All rights reserved.
           </p>
         </div>
