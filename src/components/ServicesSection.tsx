@@ -11,9 +11,9 @@ const ServicesSection = () => {
           <p className="text-secondary font-medium text-sm tracking-widest uppercase mb-3">What I Offer</p>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground">Services</h2>
         </div>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto">
           {services.map((service, index) => (
-            <div key={service.title} style={{ animationDelay: `${index * 0.1}s` }} className="animate-scale-in flex flex-col">
+            <div key={service.title} style={{ animationDelay: `${index * 0.1}s` }} className="animate-scale-in flex flex-col w-full sm:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)]">
               <ServiceCard service={service} />
               <a
                 href={getWhatsAppEnrollmentLink(service.title)}

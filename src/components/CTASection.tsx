@@ -1,8 +1,8 @@
 const contactLinks = [
   {
     label: "WhatsApp",
-    value: "+91 9342093851",
-    href: `https://wa.me/919342093851?text=${encodeURIComponent("Hello! I'm interested in learning more about your services.")}`,
+    value: "+91 70102 49949",
+    href: `https://wa.me/917010249949?text=${encodeURIComponent("Hello! I'm interested in learning more about your services.")}`,
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
@@ -13,7 +13,7 @@ const contactLinks = [
   {
     label: "Email",
     value: "nanmugai.nivetha@gmail.com",
-    href: "mailto:nanmugai.nivetha@gmail.com",
+    href: "https://mail.google.com/mail/?view=cm&fs=1&to=nanmugai.nivetha@gmail.com",
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect width="20" height="16" x="2" y="4" rx="2" />
@@ -23,8 +23,8 @@ const contactLinks = [
   },
   {
     label: "Instagram",
-    value: "@nanmugai_nivetha",
-    href: "https://www.instagram.com/nanmugai_nivetha",
+    value: "@nanmugai.nivetha",
+    href: "https://www.instagram.com/nanmugai.nivetha?igsh=MTA2c2Y1eHdxdDhvbA%3D%3D&utm_source=qr",
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
@@ -35,8 +35,8 @@ const contactLinks = [
   },
   {
     label: "YouTube",
-    value: "Nanmugai Channel",
-    href: "https://www.youtube.com/@nanmugai",
+    value: "@niviarjun7032",
+    href: "https://www.youtube.com/@niviarjun7032",
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
@@ -104,7 +104,7 @@ const CTASection = () => {
         {/* CTA Button */}
         <div className="text-center animate-fade-in-up animation-delay-400">
           <a
-            href={`https://wa.me/919342093851?text=${encodeURIComponent("Hello! I'm interested in learning more about your services.")}`}
+            href={`https://wa.me/917010249949?text=${encodeURIComponent("Hello! I'm interested in learning more about your services.")}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block border-2 border-secondary text-secondary px-10 py-3.5 rounded-full font-medium text-base hover:bg-secondary hover:text-secondary-foreground transition-all duration-300 hover:scale-105 hover:shadow-[0_0_24px_hsl(259_49%_52%_/_0.25)]"
